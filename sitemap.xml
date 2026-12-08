@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- One page, one URL: section anchors (#about, #work ...) are not separate pages and do not belong in a sitemap. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.hossain.me/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://www.hossain.me/images/profile-photo.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hossain.me/images/og-image.jpg</image:loc>
+    </image:image>
+  </url>
+</urlset>

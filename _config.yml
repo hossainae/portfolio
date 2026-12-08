@@ -1,0 +1,6 @@
+# GitHub Pages (Jekyll) build settings — keeps review/design files out of the published site.
+# Folders starting with "_" or "." (e.g. _review, .claude) are already excluded by Jekyll.
+exclude:
+  - design-mockups
+  - README.md
+  - REDESIGN-REPORT.md

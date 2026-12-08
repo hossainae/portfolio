@@ -1,0 +1,27 @@
+{
+  "id": "/",
+  "name": "Mohammad Hossain Portfolio",
+  "short_name": "MH Portfolio",
+  "description": "Portfolio of Mohammad Hossain, IT Specialist and Senior Design Manager in Dubai, UAE.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#03060f",
+  "theme_color": "#03060f",
+  "icons": [
+    {
+      "src": "/images/favicon-mh.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
